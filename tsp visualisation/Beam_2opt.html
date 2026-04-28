@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f2f4d461621f6626e0932eddb852db85 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f2f4d461621f6626e0932eddb852db85" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f2f4d461621f6626e0932eddb852db85 = L.map(
+                "map_f2f4d461621f6626e0932eddb852db85",
+                {
+                    center: [22.5, 78.9],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cd44f8c0c0f7db25068b92b7420681b9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cd44f8c0c0f7db25068b92b7420681b9.addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+            var marker_468b6452b2a6b6abd8bb13f24dae406f = L.marker(
+                [21.1458, 79.0882],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_18b222223ea9b8859ecf60d6105407cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51a626842d42268d691d605735761aa3 = $(`<div id="html_51a626842d42268d691d605735761aa3" style="width: 100.0%; height: 100.0%;">Nagpur</div>`)[0];
+                popup_18b222223ea9b8859ecf60d6105407cd.setContent(html_51a626842d42268d691d605735761aa3);
+            
+        
+
+        marker_468b6452b2a6b6abd8bb13f24dae406f.bindPopup(popup_18b222223ea9b8859ecf60d6105407cd)
+        ;
+
+        
+    
+    
+            var marker_83cbc77bc67002aa4565bd7d5d0a1ec2 = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_33ec4c6d80a9549441ea42108fb34ef4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1f4a8990cfcd1f44619f065fd131bda = $(`<div id="html_a1f4a8990cfcd1f44619f065fd131bda" style="width: 100.0%; height: 100.0%;">Mumbai</div>`)[0];
+                popup_33ec4c6d80a9549441ea42108fb34ef4.setContent(html_a1f4a8990cfcd1f44619f065fd131bda);
+            
+        
+
+        marker_83cbc77bc67002aa4565bd7d5d0a1ec2.bindPopup(popup_33ec4c6d80a9549441ea42108fb34ef4)
+        ;
+
+        
+    
+    
+            var marker_10a122e9aab2fe910aa30d2dc5bea64b = L.marker(
+                [28.7041, 77.1025],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_24555c5489f296b3057fd9075f1a7891 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16753550ce5255939c3319637150228c = $(`<div id="html_16753550ce5255939c3319637150228c" style="width: 100.0%; height: 100.0%;">Delhi</div>`)[0];
+                popup_24555c5489f296b3057fd9075f1a7891.setContent(html_16753550ce5255939c3319637150228c);
+            
+        
+
+        marker_10a122e9aab2fe910aa30d2dc5bea64b.bindPopup(popup_24555c5489f296b3057fd9075f1a7891)
+        ;
+
+        
+    
+    
+            var marker_383ce1bea0d0a87b5292db81e9d49fb1 = L.marker(
+                [18.5204, 73.8567],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_4d033d4977d29705069fee2fd7a28a7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62a409ce283d941b2bb106e9d7dbf453 = $(`<div id="html_62a409ce283d941b2bb106e9d7dbf453" style="width: 100.0%; height: 100.0%;">Pune</div>`)[0];
+                popup_4d033d4977d29705069fee2fd7a28a7e.setContent(html_62a409ce283d941b2bb106e9d7dbf453);
+            
+        
+
+        marker_383ce1bea0d0a87b5292db81e9d49fb1.bindPopup(popup_4d033d4977d29705069fee2fd7a28a7e)
+        ;
+
+        
+    
+    
+            var marker_dda770697fbc2632ad5012510f9a460a = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_ba7d349fa38d5c7185ccac547c696ba1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bf03bc0224923ad435c9d3d38436310 = $(`<div id="html_7bf03bc0224923ad435c9d3d38436310" style="width: 100.0%; height: 100.0%;">Hyderabad</div>`)[0];
+                popup_ba7d349fa38d5c7185ccac547c696ba1.setContent(html_7bf03bc0224923ad435c9d3d38436310);
+            
+        
+
+        marker_dda770697fbc2632ad5012510f9a460a.bindPopup(popup_ba7d349fa38d5c7185ccac547c696ba1)
+        ;
+
+        
+    
+    
+            var marker_cc60a978da5a8aa81e35a46c18152a0b = L.marker(
+                [23.2599, 77.4126],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_edc5e41032490b39bc3cdf2e3284b1be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d311d1f5288ecad9ead720aee6d73be7 = $(`<div id="html_d311d1f5288ecad9ead720aee6d73be7" style="width: 100.0%; height: 100.0%;">Bhopal</div>`)[0];
+                popup_edc5e41032490b39bc3cdf2e3284b1be.setContent(html_d311d1f5288ecad9ead720aee6d73be7);
+            
+        
+
+        marker_cc60a978da5a8aa81e35a46c18152a0b.bindPopup(popup_edc5e41032490b39bc3cdf2e3284b1be)
+        ;
+
+        
+    
+    
+            var marker_fb17f68c975780b5ef9b0995f5333a5e = L.marker(
+                [22.7196, 75.8577],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_f7511e22aabcd3da4b0b3e048f61c301 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_016a743dcf2aa3b09d46bdf140ba0dd4 = $(`<div id="html_016a743dcf2aa3b09d46bdf140ba0dd4" style="width: 100.0%; height: 100.0%;">Indore</div>`)[0];
+                popup_f7511e22aabcd3da4b0b3e048f61c301.setContent(html_016a743dcf2aa3b09d46bdf140ba0dd4);
+            
+        
+
+        marker_fb17f68c975780b5ef9b0995f5333a5e.bindPopup(popup_f7511e22aabcd3da4b0b3e048f61c301)
+        ;
+
+        
+    
+    
+            var marker_751c2b24bfb793f960d98c7ea8c2e4d6 = L.marker(
+                [26.9124, 75.7873],
+                {
+}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+    
+        var popup_023fd7321df22e5eaf07903e65790ac9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e0e1e088b2b1f18dcc79ecd3cfe49ec = $(`<div id="html_7e0e1e088b2b1f18dcc79ecd3cfe49ec" style="width: 100.0%; height: 100.0%;">Jaipur</div>`)[0];
+                popup_023fd7321df22e5eaf07903e65790ac9.setContent(html_7e0e1e088b2b1f18dcc79ecd3cfe49ec);
+            
+        
+
+        marker_751c2b24bfb793f960d98c7ea8c2e4d6.bindPopup(popup_023fd7321df22e5eaf07903e65790ac9)
+        ;
+
+        
+    
+    
+            var poly_line_9a89cbb27f0099cd96b1afde99d62188 = L.polyline(
+                [[21.1458, 79.0882], [23.2599, 77.4126], [28.7041, 77.1025], [26.9124, 75.7873], [22.7196, 75.8577], [19.076, 72.8777], [18.5204, 73.8567], [17.385, 78.4867], [21.1458, 79.0882]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_f2f4d461621f6626e0932eddb852db85);
+        
+</script>
+</html>
